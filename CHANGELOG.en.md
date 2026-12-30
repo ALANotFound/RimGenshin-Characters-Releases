@@ -1,3 +1,17 @@
+# 2026.12.31 v0.1.3 RimGenshin Characters Update
+
+## Highlights
+
+- With Ensemble Appearance Framework v0.1.15, you can search for Genshin characters by alias or filter them by group or region in Ensemble.
+- Reduced the size of heads, hairstyles and headwear by 10% for all 41 human characters, both on the map and in portraits. The Matrix of Eternally Transcendent Algorithms keeps its original size.
+- Adjusted how the head meets the neck at each age, including for Klee and Nahida. Realigned the back layers of 17 long hairstyles.
+
+Use Ensemble Appearance Framework v0.1.11 or later. We recommend v0.1.15. Back up your saves before updating and restart the game afterward.
+
+Thank you for helping us test and improve the mod!
+
+---
+
 # 2026.12.29 v0.1.2 RimGenshin Characters Update
 
 ## Highlights
