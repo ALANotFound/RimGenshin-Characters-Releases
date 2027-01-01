@@ -1,3 +1,21 @@
+# 2027.01.01  RimGenshin Characters v0.1.4 Update
+
+## Highlights
+
+- The Matrix’s core dims on death. Its projection grows darker as the body decays and regains its original colors on resurrection.
+- Lightened the Tsaritsa’s face and ears to better match her body’s skin tone.
+- Characters who cannot wear their signature outfit on arrival keep their generated clothes. The log now identifies the item and the reason once per character and issue.
+- Prevented ordinary pawns from randomly receiving either invisible hairstyle and removed both from the styling station’s choices.
+- Added English and Simplified Chinese names for 74 head types so Character Editor lists their names instead of internal IDs.
+- Fixed failed character arrivals being treated as successful. If a resurrected character cannot appear at the chosen spot, a message now explains how to use Recall to try again.
+- Fixed single names being marked invalid and displaying a trailing space. Existing saves automatically correct matching default names and keep player edits.
+
+Use Ensemble Appearance Framework v0.1.11 or later. We recommend v0.1.16. Back up your saves before updating and restart the game afterward.
+
+Thank you for helping us test and improve the mod!
+
+---
+
 # 2026.12.31 v0.1.3 RimGenshin Characters Update
 
 ## Highlights
